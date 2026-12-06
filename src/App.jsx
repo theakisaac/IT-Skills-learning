@@ -8,9 +8,10 @@ function App() {
 
   return(
 <>
-<div className=" min-h-[600px] bg-cover bg-center "
+<div className="relative min-h-150 bg-cover bg-[center_80%] md:bg-[center_65%] "
 style={{ backgroundImage: `url(${background})`}}
 >
+  <div className="absolute inset-0 bg-teal-950/40"></div>
 <Navbar />
 <Hero />
 </div>

@@ -15,7 +15,7 @@ setIsNavOpen(false)
 
     return (
         <div className="flex w-full justify-center">
-        <nav className="relative flex items-center mt-4 mb-7 px-8 py-8 w-[90%] justify-between bg-boxBgColor border-2 border-borderColor max-w-full text-boxText rounded-full md:w-[60%]">
+        <nav className="relative flex items-center mt-4 mb-40 px-8 py-8 w-[90%] justify-between bg-boxBgColor border-2 border-borderColor max-w-full text-boxText rounded-full md:w-[60%]">
 <a onClick={closeNavbar} href="#home" className="font-script text-2xl text-white">Travelle</a>
 
 
