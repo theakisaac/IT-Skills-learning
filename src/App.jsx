@@ -1,7 +1,7 @@
 import Navbar from "./sections/Navbar"
 import Hero from "./sections/Hero"
 import background from "./assets/background.jpg"
-
+import Explore from "./sections/Explore"
 
 
 function App() {
@@ -15,6 +15,8 @@ style={{ backgroundImage: `url(${background})`}}
 <Navbar />
 <Hero />
 </div>
+
+<Explore />
 
 </>
   );
