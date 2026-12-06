@@ -4,5 +4,17 @@
 
 body {
     background-color: rgb(243, 243, 243);
-    color: black;
+     --color-text: var(--color-black);
+}
+
+@theme {
+  --color-primary: var(--color-cyan-300);
+  --color-secondary: var(--color-cyan-900);
+  --color-background: var(--color-cyan-100);
+  --color-text: var(--color-black);
+  --color-boxBgColor: var(--color-cyan-900);
+  --color-boxText: var(--color-cyan-100);
+    --color-borderColor: var(--color-cyan-100);
+
+
 }
