@@ -1,14 +1,16 @@
 function Hero(){
 
-
     return (
 
         <section>
-        <p className="text-4xl">Hi Isaac</p>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci a assumenda, deleniti repellendus natus fuga, sit deserunt pariatur sint quibusdam sed ea quod exercitationem temporibus delectus ratione modi dolorem omnis!</p>
 
+        <div className="inset-0 z-10 bg-black/30"> 
 
-        </section>
+        </div>
+
+        <div className="text-4xl">Explore the world</div>
+        
+         </section>
     )
 }
 

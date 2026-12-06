@@ -14,10 +14,9 @@ setIsNavOpen(false)
 
 
     return (
-<div className="min-h-screen">
         <div className="flex w-full justify-center">
-        <nav className="relative flex items-center mt-4 mb-7 px-8 py-8 w-[90%] justify-between bg-boxBgColor border-2 border-borderColor text-boxText rounded-full md:w-[60%]">
-<a onClick={closeNavbar} href="#home">Logo</a>
+        <nav className="relative flex items-center mt-4 mb-7 px-8 py-8 w-[90%] justify-between bg-boxBgColor border-2 border-borderColor max-w-full text-boxText rounded-full md:w-[60%]">
+<a onClick={closeNavbar} href="#home" className="font-script text-2xl text-white">Travelle</a>
 
 
 {/* Desktop view */}
@@ -42,11 +41,11 @@ type="button" className="tracking-widest md:hidden">
 isNavOpen && (
 <ul className="absolute z-50 flex flex-col w-full px-6 py-10 items-end bg-boxBgColor border-2 border-borderColor text-boxText rounded-4xl top-full mt-0.2 mb-6 right-0 gap-6 md:hidden">
 
-<li onClick={closeNavbar} className="hover:text-green-300"><a href="#home">Home</a></li>
-<li onClick={closeNavbar} className="hover:text-green-300"><a href="#about">About us</a></li>
-<li onClick={closeNavbar} className="hover:text-green-300"><a href="#explore">Explore</a></li>
-<li onClick={closeNavbar} className="hover:text-green-300"><a href="#services">Services</a></li>
-<li onClick={closeNavbar} className="hover:text-green-300"><a href="#contact">Contact us</a></li>
+<li onClick={closeNavbar} className="hover:text-primary"><a href="#home">Home</a></li>
+<li onClick={closeNavbar} className="hover:text-primary"><a href="#about">About us</a></li>
+<li onClick={closeNavbar} className="hover:text-primary"><a href="#explore">Explore</a></li>
+<li onClick={closeNavbar} className="hover:text-primary"><a href="#services">Services</a></li>
+<li onClick={closeNavbar} className="hover:text-primary"><a href="#contact">Contact us</a></li>
 <button onClick={closeNavbar} type="button" className="bg-primary hover:text-secondary hover:bg-cyan-200 text-secondary rounded-md px-3 py-1 md:flex">Book now</button>
 
 </ul>
@@ -55,7 +54,6 @@ isNavOpen && (
         }
 
         </nav>
- </div>
  </div>
     )
 }

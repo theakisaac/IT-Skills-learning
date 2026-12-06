@@ -3,9 +3,15 @@
 
 
 body {
-    background-color: rgb(243, 243, 243);
-     --color-text: var(--color-black);
-}
+    background-color: var(--color-cyan-50);
+    /* background: url("./assets/background.jpg") no-repeat;
+    background-position: 20% center;
+    background-size: 200px;
+    background-size: cover; */
+    color: var(--color-black);
+    font-family: var(--font-body);
+
+  }
 
 @theme {
   --color-primary: var(--color-cyan-300);
@@ -16,5 +22,9 @@ body {
   --color-boxText: var(--color-cyan-100);
     --color-borderColor: var(--color-cyan-100);
 
+
+     --font-heading: "IM Fell English SC", serif;
+  --font-body: "DM Serif Text", sans-serif;
+  --font-script: "Norican", sans-serif;
 
 }
