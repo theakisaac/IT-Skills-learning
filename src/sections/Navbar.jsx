@@ -1,118 +1,64 @@
-
+import { useState } from "react";
 function Navbar() {
 
+const [isNavOpen, setIsNavOpen] = useState(false)
+
+function handleNavbar() {
+setIsNavOpen((prevNavbar) => !prevNavbar)
+}
+
+function closeNavbar() {
+setIsNavOpen(false)
+
+}
 
 
     return (
+<div className="min-h-screen">
+        <div className="flex w-full justify-center">
+        <nav className="relative flex items-center mt-4 px-8 py-8 w-[90%] justify-between bg-teal-950 border-2 border-green-200 text-green-50 rounded-full md:w-[60%]">
+<a onClick={closeNavbar} href="#home">Logo</a>
 
-        <nav>
+
+{/* Desktop view */}
+<ul className="hidden gap-6 md:flex">
+
+<li className="hover:text-green-300"><a href="#home">Home</a></li>
+<li className="hover:text-green-300"><a href="#about">About us</a></li>
+<li className="hover:text-green-300"><a href="#explore">Explore</a></li>
+<li className="hover:text-green-300"><a href="#services">Services</a></li>
+<li className="hover:text-green-300"><a href="#contact">Contact us</a></li>
+</ul>
+
+<button type="button" className="hidden bg-green-100 hover:text-green-200 hover:bg-green-900 text-green-800 rounded-md px-3 py-1 md:flex">Book now</button>
+        
+        {/* Mobile view */}
+<button onClick={handleNavbar}
+type="button" className="tracking-widest md:hidden">
+    {isNavOpen ? "X" : "|||"}
+</button>
+        
+        {
+isNavOpen && (
+<ul className="absolute z-50 flex flex-col w-full px-6 py-10 items-end bg-teal-950 border-2 border-green-200 text-green-50 rounded-4xl top-full mt-0.2 right-0 gap-6 md:hidden">
+
+<li onClick={closeNavbar} className="hover:text-green-300"><a href="#home">Home</a></li>
+<li onClick={closeNavbar} className="hover:text-green-300"><a href="#about">About us</a></li>
+<li onClick={closeNavbar} className="hover:text-green-300"><a href="#explore">Explore</a></li>
+<li onClick={closeNavbar} className="hover:text-green-300"><a href="#services">Services</a></li>
+<li onClick={closeNavbar} className="hover:text-green-300"><a href="#contact">Contact us</a></li>
+<button onClick={closeNavbar} type="button" className="bg-green-100 hover:text-green-200 hover:bg-green-900 text-green-800 rounded-md px-3 py-1 md:flex">Book now</button>
+
+</ul>
+
+)
+        }
 
         </nav>
+ </div>
+ </div>
     )
 }
 
 
 export default Navbar
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// import { useState } from "react";
-
-// function Navbar() {
-// const [isNavbarOpen, setIsNavbarOpen] = useState(false);
-
-// function handleNavbar() {
-//  setIsNavbarOpen((prevIsNavbarOpen) => !prevIsNavbarOpen)
-// }
-
-// function closeMenu() {
-//      setIsNavbarOpen(false)
-
-// }
-
-
-// return (
-
-//     <nav className="relative flex justify-between items-center py-5 px-6 bg-green-950 text-white">
-// <a href="#home" onClick={closeMenu}>Logo</a>
-
-
-//  {/* Desktop mode */}
-
-//  <ul className="hidden gap-7 items-center md:flex">
-//     <li><a href="#home">Home</a></li>
-//     <li><a href="#about">About us</a></li>
-//     <li><a href="#explore">Explore</a></li>
-//     <li><a href="#contact">Contact</a></li>
-
-//     <button type="button" className="rounded-md text-green-950 px-3 py-1 bg-green-200">Book now</button>
-//  </ul>
-
-//  {/* Mobile View */}
-//  <button type="button" 
-//  onClick={handleNavbar}
-//  className="md:hidden">
-//     {isNavbarOpen ? "Close" : "Menu"}
-//  </button>
-
-// {isNavbarOpen && (
-
-// <ul className="absolute right-0 top-full z-50 bg-green-950 w-full flex flex-col gap-5 py-5 px-6 items-end md:hidden">
-//     <li onClick={closeMenu}><a href="#home">Home</a></li>
-//     <li onClick={closeMenu}><a href="#about">About us</a></li>
-//     <li onClick={closeMenu}><a href="#explore">Explore</a></li>
-//     <li onClick={closeMenu}><a href="#contact">Contact</a></li>
-
-//     <button onClick={closeMenu} type="button" className="rounded-md text-green-950 px-3 py-1 bg-green-200">Book now</button>
-//  </ul>
-
-
-// )}
- 
-
-// </nav>
-// )
-
-// }
-
-// export default Navbar
-
-
