@@ -8,7 +8,7 @@ function App() {
 
   return(
 <>
-<div className="relative min-h-150 bg-cover bg-[center_80%] md:bg-[center_65%] "
+<div className="relative min-h-screen bg-cover bg-[center_80%] md:bg-[center_65%] "
 style={{ backgroundImage: `url(${background})`}}
 >
   <div className="absolute inset-0 bg-teal-950/40"></div>
