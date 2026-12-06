@@ -6,8 +6,9 @@ function Hero(){
 
     return (
 
-        <section  className="relative text-center text-white items-center z-20 py-5">
+        <section id="home"  className="relative my-5 text-center text-white items-center z-20 py-16">
         <Container>
+          <p className="border bg-cyan-900/50 px-5 py-2 rounded-full mx-auto text-sm font-bold mb-4 w-fit flex items-center">LAGOS - NIGERIA & BEYOND</p>
               <h1 className="text-4xl tracking-tight font-extrabold font-body md:text-6xl">The World is yours. Explore it <span className="text-5xl md:text-7xl font-script text-primary">Boundlessly</span> .</h1>
         <p className="text-sm mt-3 mb-10 md:text-lg md:px-22">From breathtaking escapes to extraordinary adventures, we create seamless travel experiences designed around you.</p>
          
