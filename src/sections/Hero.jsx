@@ -31,7 +31,7 @@ function Hero(){
   
     </div>
   <div className="px-2 py-2 border-l border-primary">
-    <h1 className="text-4xl font-script md:text-6xl">23+</h1>
+    <h1 className="text-4xl font-script md:text-6xl">35+</h1>
     <p className="text-sm text-primary">Destinations</p>
   
   </div>
