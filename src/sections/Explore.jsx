@@ -1,10 +1,9 @@
-import Container from "../component/Container";
 
 const trips = [
     {
         destination: "Nairobi X Zanzibar",
         duration: "6 Days/5 Nights",
-        price: 260000,
+        price: 2600000,
         image: "/travelCard/zanzibar.jpg",
         packages: ["Hiking", "Mountaineering", "Quad Biking"]
     },
@@ -28,46 +27,66 @@ const trips = [
     }
 ]
 
-
 function Explore() {
 
 
     return (
+        <section className="py-9 justify-center mx-auto">
+           
+         
+            <div className="mx-auto items-center text-center mb-5">
+                <h1 className="text-3xl font-bold">There's a place for you...</h1>
+<p>Enjoying the wonders of the world without limits</p></div>
 
-        <section id="explore" className="mx-auto my-15 text-center">
-<Container>
+<div className="grid border border-secondary w-[70%] md:w-[80%] rounded-2xl py-1 px-1 mx-auto justify-center gap-5 md:grid-cols-3">
+{
+trips.map((trip) => {
+    return (
+        <div key={trip.destination} className="border rounded-2xl border-primary w-full py-1 px-1">
+            
+            <img 
+            src={trip.image} 
+            alt={trip.destination} 
+            className=" h-60 object-cover w-full mb-2 rounded-2xl"/>
+<div className="py-1 px-1 my-2">
+    <p className="text-xs font-semibold mb-1 w-fit px-2 py-1 rounded-lg bg-primary">FEATURED DESTINATIONS</p>
 
-                          <h1 className="text-2xl text-secondary tracking-tight font-extrabold font-body md:text-4xl">There's a destination curated for you.</h1>
+    <h3 className="text-xl font-bold text-secondary">{trip.destination}</h3>
+<p>{trip.duration}</p>
+<p>#{trip.price.toLocaleString("en-NG")}</p>
 
-        <p>From serene island retreats to vibrant cities, discover destinations worth travelling for.</p>
-
-<div className="w-full my-9 grid md:grid-cols-3 gap-5 justify-center">
+<ul className="flex gap-1 flex-wrap">
     {
-        trips.map((trip) => {
+        trip.packages.map((packageName) => {
             return (
-                <div key={trip.destination} className="relative">
-                    <img 
-                    src={trip.image} 
-                    alt={trip.destination} className="w-full h-90 rounded-xl object-cover"/>
-
-      <div className="absolute bottom-2 left-1/2 bg-black/30 w-[95%] h-30 -translate-x-1/2 rounded-xl backdrop-blur-sm border-white border-1 p-4 shadow-lg">
-
-
-</div>
-
-                </div>
+                <li key={packageName} className="text-sm">| {packageName}</li>
             )
         })
     }
+</ul>
+
+
 </div>
 
-</Container>
 
-    </section>
+
+
+
+
+            </div>   
+            
+        )
+})
+
+}
+
+</div>
+
+        </section>
     )
 }
 
-export default Explore;
+export default Explore
 
 
 
@@ -86,58 +105,48 @@ export default Explore;
 
 
 
-// const trips = [
-//   {
-//     destination: "Cape Town",
-//     date: "15 January 2027",
-//     price: 850,
-//     packages: ["Standard", "Premium", "Luxury"],
-//   },
-//   {
-//     destination: "Dubai",
-//     date: "20 February 2027",
-//     price: 1200,
-//     packages: ["Classic", "Premium", "VIP"],
-//   },
-//   {
-//     destination: "Paris",
-//     date: "10 March 2027",
-//     price: 1500,
-//     packages: ["Economy", "Business", "Luxury"],
-//   },
-// ];
+
+
+
+
 
 
 // function Explore() {
-//   return (
-//     <section className="grid gap-6 md:grid-cols-3">
 
-//       {trips.map((trip) => (
-//         <div key={trip.destination} className="rounded-xl border p-5">
 
-//           <h2 className="text-2xl font-bold">
-//             {trip.destination}
-//           </h2>
+//     return (
 
-//           <p>Trip Date: {trip.date}</p>
+//         <section id="explore" className="mx-auto my-15 text-center">
+// <Container>
 
-//           <p className="font-semibold text-primary">
-//             From ${trip.price}
-//           </p>
+//                           <h1 className="text-2xl text-secondary tracking-tight font-extrabold font-body md:text-4xl">There's a destination curated for you.</h1>
 
-//           <h3 className="mt-4 font-semibold">Available Packages</h3>
+//         <p>From serene island retreats to vibrant cities, discover destinations worth travelling for.</p>
 
-//           <ul>
-//             {trip.packages.map((item) => (
-//               <li key={item}>✓ {item}</li>
-//             ))}
-//           </ul>
+// <div className="w-full my-9 grid md:grid-cols-3 gap-5 justify-center">
+//     {
+//         trips.map((trip) => {
+//             return (
+//                 <div key={trip.destination} className="relative">
+//                     <img 
+//                     src={trip.image} 
+//                     alt={trip.destination} className="w-full h-90 rounded-xl object-cover"/>
 
-//         </div>
-//       ))}
+//       <div className="absolute bottom-2 left-1/2 bg-black/30 w-[95%] h-30 -translate-x-1/2 rounded-xl backdrop-blur-sm border-white border-1 p-4 shadow-lg">
+
+
+// </div>
+
+//                 </div>
+//             )
+//         })
+//     }
+// </div>
+
+// </Container>
 
 //     </section>
-//   );
+//     )
 // }
 
 // export default Explore;
