@@ -14,7 +14,8 @@ function Hero(){
          
          <div className="flex items-center gap-4 justify-center">
           
-                    <button className="border rounded-lg border-white px-8 py-2 text-white hover:border-primary hover:text-primary">Explore Destinations</button>
+<a href="#explore" className="border rounded-lg border-white px-8 py-2 text-white hover:border-primary hover:text-primary">Exploere Destinations</a>
+
 <Button>Book your Trip</Button>
 </div>
 

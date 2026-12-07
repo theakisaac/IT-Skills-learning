@@ -1,0 +1,78 @@
+import Container from "../component/Container";
+
+const services = [
+    {name: "Flight Bookings",
+       details: "Seamless flight arrangements, tailored to your schedule and preferences",
+       image: "/travelCard/flight.jpg"
+    },
+
+    {
+        name: "Hotel Reservations",
+       details: "Exceptional stays, handpicked for comfort, style, and convenience.",
+       image: "/travelCard/hotel.jpg"
+    },
+
+    {
+        name: "Holiday Packages",
+        details: "Carefully curated escapes designed around your idea of the perfect holiday.",
+        image: "/travelCard/holiday.jpg"
+    },
+
+    {
+        name: "Visa Assistance",
+details: "Professional guidance to help you navigate your travel documentation.",
+            image: "/travelCard/visa.jpg"
+},
+
+    {
+        name: "Personalised Travel Planning",
+        details: "Thoughtful itineraries shaped around your interests, budget, and travel style.",
+           image: "/travelCard/travel1.jpg"
+ }
+]
+
+function Services() {
+
+    return (
+
+        <section id="services" className="bg-secondary py-10 text-white">
+<Container>
+
+<div className="text-center mb-7">
+    <h2 className="text-3xl text-primary font-bold">
+            Every detail is thoughtfully arranged.
+        
+        </h2>
+     <p>
+        Whether it's a quick getaway or a journey across continents, we're here to make every step effortless.
+        </p>   
+</div>
+
+</Container>
+
+<div className="grid gap-3 mx-auto justify-center  items-center w-[80%] grid-cols-2 md:grid-cols-4">
+    {
+        services.map((service) => {
+            return (
+                <div key={service.name} className="bg-primary/60 rounded-2xl p-3 mx-auto items-center text-primary">
+                   
+                   <h3 className="text-xl font-bold my-2">{service.name}</h3>
+                   <p className="text-white mb-4 text-sm leading-tight">
+                    {service.details}
+                   </p>
+
+<img
+src={service.image}
+alt={service.name} className="h-25 object-cover rounded-xl w-full" />
+                  
+                </div>
+            )
+        })
+    }
+</div>
+        
+        </section>
+    )
+}
+
+export default Services;
