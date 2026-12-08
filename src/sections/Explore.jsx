@@ -80,7 +80,7 @@ function Explore() {
                         {
                             trip.packages.map((tripPackage) => {
                                 return (
-                                    <li>
+                                    <li key={tripPackage}>
                                    | <span className="text-sm text-primary">{tripPackage}</span>
                                     </li>
                                 )

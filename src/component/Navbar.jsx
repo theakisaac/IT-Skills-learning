@@ -1,8 +1,6 @@
 import { useState } from "react";
 import Button from "../component/Button";
 
-
-
 function Navbar() {
 
 const [isNavOpen, setIsNavOpen] = useState(false)
