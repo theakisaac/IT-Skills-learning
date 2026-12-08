@@ -1,4 +1,6 @@
 import Container from "../component/Container";
+import Button from "../component/Button";
+
 
 const services = [
     {name: "Flight Bookings",
@@ -54,17 +56,24 @@ function Services() {
     {
         services.map((service) => {
             return (
-                <div key={service.name} className="bg-primary/60 rounded-2xl p-3 mx-auto items-center text-primary">
+                <div key={service.name} className="bg-primary/60 rounded-2xl p-3 mx-auto items-center text-primary hover:border hover:border-white">
                    
                    <h3 className="text-xl font-bold my-2">{service.name}</h3>
                    <p className="text-white mb-4 text-sm leading-tight">
                     {service.details}
                    </p>
 
+
+<div className="relative">
 <img
 src={service.image}
 alt={service.name} className="h-25 object-cover rounded-xl w-full" />
-                  
+
+                <Button className="absolute ml-1 mb-1 text-xs bottom-0 left-1/4 -translate-x-1/2">Enquire now</Button>  
+                
+</div>
+
+                
                 </div>
             )
         })
