@@ -41,18 +41,18 @@ function Services() {
 <Container>
 
 <div className="text-center mb-7">
-    <h2 className="text-3xl text-primary font-bold">
+    <h2 className="text-2xl text-primary font-bold">
             Every detail is thoughtfully arranged.
         
         </h2>
-     <p>
+     <p className="text-xs mt-1">
         Whether it's a quick getaway or a journey across continents, we're here to make every step effortless.
         </p>   
 </div>
 
 </Container>
 
-<div className="grid gap-3 mx-auto justify-center  items-center w-[80%] grid-cols-2 md:grid-cols-4">
+<div className="grid gap-3 mx-auto justify-center items-center w-[80%] grid-cols-1 md:grid-cols-4">
     {
         services.map((service) => {
             return (
@@ -69,7 +69,7 @@ function Services() {
 src={service.image}
 alt={service.name} className="h-25 object-cover rounded-xl w-full" />
 
-                <Button className="absolute ml-1 mb-1 text-xs bottom-0 left-1/4 -translate-x-1/2">Enquire now</Button>  
+                <Button className="absolute ml-1 mb-1 text-xs bottom-0 left-1/5 -translate-x-1/2">Enquire now</Button>  
                 
 </div>
 

@@ -38,8 +38,8 @@ function Explore() {
         <section id="explore" className="py-9 justify-center mx-auto">
 <Container>
     <div className="mb-8 text-center justify-center">
-<h2 className="text-2xl font-bold text-secondary text-shadow-secondary">Experience unforgettable moments at extraordinary places.</h2>
-        <p className="text-base">From serene island retreats to vibrant cities, discover destinations worth travelling for.</p>
+<h2 className="text-xl font-bold text-secondary text-shadow-secondary">Experience unforgettable moments at extraordinary places.</h2>
+        <p className="leading-tight text-sm ">From serene island retreats to vibrant cities, discover destinations worth travelling for.</p>
       
     </div>
 
@@ -49,16 +49,16 @@ function Explore() {
     {
         trips.map((trip) => {
             return (
-                <div key={trip.destination} className="relative">
+                <div key={trip.destination} className="relative text-xs">
                     <img
                     src={trip.image}
                     alt={trip.destination} className="w-full hover:border hover:border-primary hover:shadow-2xl h-90 object-cover"/>
 
-                    <div className="absolute py-3 text-white text-sm bottom-0 left-1/2 bg-black/30 w-full h-35 -translate-x-1/2 backdrop-blur-sm border-white p-4 shadow-lg">
-                    
+                    <div className="absolute py-5 text-white text-xs bottom-0 left-1/2 bg-black/30 w-full h-42 -translate-x-1/2 backdrop-blur-sm border-white p-4 shadow-lg">
+                   
                     <div className="flex justify-between items-center">
-                       <h3 className=" text-white z-500">
-                       Destination: <span className="text-base text-primary font-bold">{trip.destination}</span>
+                       <h3 className=" text-white z-500 text-xs">
+                       Destination: <span className="text-primary font-bold">{trip.destination}</span>
                     </h3>
 
                     <Button>
@@ -68,20 +68,20 @@ function Explore() {
                     </div>
                     
 
-                    <p>
-                        Duration: <span className="text-base text-primary">{trip.duration}</span>
+                    <p className="mb-2">
+                        Duration: <span className="text-xs text-primary">{trip.duration}</span>
                     </p>
 
-                    <p>
-                        Price: <span className="text-base text-primary">From #{trip.price.toLocaleString("en-NG")}</span>
+                    <p className="mb-2">
+                        Price: <span className="text-xs text-primary">From #{trip.price.toLocaleString("en-NG")}</span>
                     </p>
 
-                    <ul className="flex flex-wrap mb-3 gap-1 justify-start">Inclusions: 
+                    <ul className="flex flex-wrap mb-3 gap-1 items-center justify-start text-xs">Inclusions: 
                         {
                             trip.packages.map((tripPackage) => {
                                 return (
                                     <li key={tripPackage}>
-                                   | <span className="text-sm text-primary">{tripPackage}</span>
+                                   | <span className="text-primary">{tripPackage}</span>
                                     </li>
                                 )
                             })

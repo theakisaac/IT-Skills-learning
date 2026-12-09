@@ -1,4 +1,6 @@
 import Container from "./Container"
+import { FaInstagram } from "react-icons/fa";
+import { FaFacebookF } from "react-icons/fa";
 
 
 function Footer() {
@@ -8,10 +10,16 @@ function Footer() {
         <section className="text-white/80 bg-secondary pt-14">
             <Container>
                 
-                <div className="grid gap-7 mb-10 md:grid-cols-4">
+                <div className="grid gap-7 mb-10 text-xs md:grid-cols-4">
 
                     <div><a href="#home" className="font-script text-2xl text-white">Travelle<span className="font-body text-primary text-3xl">.</span></a>
- <p className="text-primary leading-tight">We are your trusted travel partner. We turn your travel dreams into reality.</p>
+ <p className="text-primary leading-tight mb-2">We are your trusted travel partner. We turn your travel dreams into reality.</p>
+
+<ul className="flex">
+    <a href=""><li><FaInstagram /></li></a>
+    <a href=""><li><FaFacebookF /></li></a>
+</ul>
+
  </div>
                     <ul className="flex flex-col gap-2">
                         <li className="font-bold text-primary">SERVICES</li>
@@ -41,7 +49,7 @@ function Footer() {
  
  </div>
  
- <p className="flex mx-auto justify-center border-t text-white/80 border-primary/20 mt-16 p-4">©{currentYear} Travelle Travel Services. All rights reserved.</p>
+ <p className="flex text-xs mx-auto justify-center border-t text-white/80 border-primary/20 mt-16 p-4">©{currentYear} Travelle Travel Services. All rights reserved.</p>
 
             </Container>
     
