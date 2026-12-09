@@ -9,8 +9,8 @@ function Hero(){
         <section id="home"  className="relative my-5 text-center text-white items-center z-20 py-10">
         <Container>
           <p className="border bg-cyan-900/50 px-3 py-2 rounded-full mx-auto text-xs font-bold mb-2 w-fit flex items-center">LAGOS - NIGERIA & BEYOND</p>
-              <h1 className="text-2xl tracking-tight font-extrabold font-body md:text-6xl">The World is yours. Explore it <TypingText /></h1>
-        <p className="text-sm leading-tight mb-10 md:text-lg md:px-22">From breathtaking escapes to extraordinary adventures, we create seamless travel experiences designed around you.</p>
+              <h1 className="text-2xl w-full tracking-tight font-extrabold font-body md:text-5xl">The World is yours. Explore it <TypingText /></h1>
+        <p className="text-sm leading-tight m-5 md:text-lg">From breathtaking escapes to extraordinary adventures, we create seamless travel experiences designed around you.</p>
          
          <div className="flex items-center gap-2 justify-center">
           

@@ -17,12 +17,12 @@ setIsNavOpen(false)
 
     return (
         <div className="flex w-full justify-center">
-        <nav className="relative flex items-center mt-4 px-8 py-5 w-[90%] justify-between bg-boxBgColor border border-borderColor max-w-full text-boxText rounded-full md:w-[60%]">
+        <nav className="relative flex items-center mt-4 px-8 py-5 w-[90%] justify-between bg-boxBgColor border border-borderColor max-w-full text-boxText rounded-full text-sm md:w-[80%] lg:[70%]">
 <a onClick={closeNavbar} href="#home" className="font-script text-2xl text-white">Travelle<span className="font-body text-primary text-3xl">.</span></a>
 
 
 {/* Desktop view */}
-<ul className="hidden gap-6 md:flex">
+<ul className="hidden gap-6 md:gap-4 md:flex">
 
 <li className="hover:text-primary"><a href="#home">Home</a></li>
 <li className="hover:text-primary"><a href="#about">About us</a></li>
