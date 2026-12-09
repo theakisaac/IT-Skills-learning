@@ -45,7 +45,7 @@ function Explore() {
 
 </Container>
  
- <div className="grid gap-5 mx-auto w-[90%] md:grid-cols-3">
+ <div className="grid gap-5 mx-auto w-[90%] min-[1100px]:grid-cols-3">
     {
         trips.map((trip) => {
             return (
@@ -54,7 +54,7 @@ function Explore() {
                     src={trip.image}
                     alt={trip.destination} className="w-full hover:border hover:border-primary hover:shadow-2xl h-90 object-cover"/>
 
-                    <div className="absolute py-5 text-white text-xs bottom-0 left-1/2 bg-black/30 w-full h-42 -translate-x-1/2 backdrop-blur-sm border-white p-4 shadow-lg">
+                    <div className="absolute py-5 text-white text-base bottom-0 left-1/2 bg-black/30 w-full h-42 -translate-x-1/2 backdrop-blur-sm border-white p-4 shadow-lg">
                    
                     <div className="flex justify-between items-center">
                        <h3 className=" text-white z-500 text-xs">

@@ -18,6 +18,12 @@ const testimonials = [
         message: "Professional, reliable, and attentive. Every moment felt effortless. Highly recommended!",
         name: "— Chisom E., Port Harcourt",
         stars: "⭐⭐⭐⭐⭐"
+    },
+
+     {
+        message: "Active and reliable travel agency company who does the right and ensure maximum satisfaction.",
+        name: "— Isaac A., Lusaka, Zambia",
+        stars: "⭐⭐⭐⭐⭐"
     }
 
 ]
@@ -39,7 +45,7 @@ function Testimonials() {
 </div> 
        </Container>
 
-<div className="grid md:grid-cols-3  gap-8 w-[80%] justify-center mx-auto">
+<div className="grid min-[1100px]:grid-cols-3  gap-4 w-[80%] justify-center mx-auto">
 {
     testimonials.map((testimonial) => {
         return (

@@ -50,9 +50,9 @@ function Services() {
         </p>   
 </div>
 
-</Container>
 
-<div className="grid gap-8 mx-auto justify-center items-center w-[80%] grid-cols-1 md:grid-cols-4">
+
+<div className="grid gap-8 mx-auto justify-center items-center w-full min-[1100px]:grid-cols-4">
     {
         services.map((service) => {
             return (
@@ -69,7 +69,7 @@ function Services() {
 src={service.image}
 alt={service.name} className="h-25 object-cover rounded-xl w-full" />
 
-                <Button className="absolute ml-1 mb-1 text-xs bottom-0 left-1/5 -translate-x-1/2">Enquire now</Button>  
+                <Button className="absolute ml-3 mb-1 text-xs bottom-0 left-1/5 -translate-x-1/2">Enquire now</Button>  
                 
 </div>
 
@@ -79,7 +79,7 @@ alt={service.name} className="h-25 object-cover rounded-xl w-full" />
         })
     }
 </div>
-        
+        </Container>
         </section>
     )
 }
