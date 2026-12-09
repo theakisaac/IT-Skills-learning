@@ -30,11 +30,11 @@ function TypingText() {
   }, [charIndex, currentPhrase]);
   
 return (
-  <h2 className="mb-5 text-5xl leading-base font-script text-primary">
+  <span className="mb-5 sm:text-5xl md:text-5xl leading-base font-script text-primary">
     {currentPhrase.slice(0, charIndex)}
 
     <span className="ml-1 inline-block animate-pulse">|</span>
-  </h2>
+  </span>
 );
 
 

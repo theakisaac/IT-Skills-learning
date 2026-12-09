@@ -11,7 +11,7 @@ function App() {
 
   return(
 <>
-<div className="relative h-175 bg-cover bg-position-[center_80%] md:bg-position-[center_65%]"
+<div className="relative min-h-full bg-cover bg-position-[center_80%] md:bg-position-[center_65%]"
 style={{ backgroundImage: `url(${background})`}}
 >
   <div className="absolute inset-0 bg-teal-950/40"></div>

@@ -26,7 +26,7 @@ const testimonials = [
 function Testimonials() {
 
     return(
-        <section className="py-10">
+        <section className="py-20">
 
             <Container>
 
@@ -39,7 +39,7 @@ function Testimonials() {
 </div> 
        </Container>
 
-<div className="grid md:grid-cols-3  gap-3 w-[80%] justify-center mx-auto">
+<div className="grid md:grid-cols-3  gap-8 w-[80%] justify-center mx-auto">
 {
     testimonials.map((testimonial) => {
         return (

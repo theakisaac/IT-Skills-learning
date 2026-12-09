@@ -6,11 +6,11 @@ function Hero(){
 
     return (
 
-        <section id="home"  className="relative my-5 text-center text-white items-center z-20 py-16">
+        <section id="home"  className="relative my-5 text-center text-white items-center z-20 py-10">
         <Container>
-          <p className="border bg-cyan-900/50 px-5 py-2 rounded-full mx-auto text-xs font-bold mb-2 w-fit flex items-center">LAGOS - NIGERIA & BEYOND</p>
-              <h1 className="text-4xl tracking-tight font-extrabold font-body md:text-6xl">The World is yours. Explore it <TypingText /></h1>
-        <p className="text-sm mt-3 mb-10 md:text-lg md:px-22">From breathtaking escapes to extraordinary adventures, we create seamless travel experiences designed around you.</p>
+          <p className="border bg-cyan-900/50 px-3 py-2 rounded-full mx-auto text-xs font-bold mb-2 w-fit flex items-center">LAGOS - NIGERIA & BEYOND</p>
+              <h1 className="text-2xl tracking-tight font-extrabold font-body md:text-6xl">The World is yours. Explore it <TypingText /></h1>
+        <p className="text-sm leading-tight mb-10 md:text-lg md:px-22">From breathtaking escapes to extraordinary adventures, we create seamless travel experiences designed around you.</p>
          
          <div className="flex items-center gap-2 justify-center">
           
@@ -19,7 +19,7 @@ function Hero(){
 <Button>Book your Trip</Button>
 </div>
 
-<div className="flex justify-center gap-7 px-1 py-6 my-7">
+<div className="flex justify-center gap-7 px-1 py-4 my-7">
   
   <div className="border-l border-primary px-2 py-2">
     <h1 className="text-xl font-script md:text-6xl">1,250+</h1>

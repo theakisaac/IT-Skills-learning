@@ -37,7 +37,7 @@ function Services() {
 
     return (
 
-        <section id="services" className="bg-secondary py-10 text-white">
+        <section id="services" className="bg-secondary py-20 text-white">
 <Container>
 
 <div className="text-center mb-7">
@@ -52,11 +52,11 @@ function Services() {
 
 </Container>
 
-<div className="grid gap-3 mx-auto justify-center items-center w-[80%] grid-cols-1 md:grid-cols-4">
+<div className="grid gap-8 mx-auto justify-center items-center w-[80%] grid-cols-1 md:grid-cols-4">
     {
         services.map((service) => {
             return (
-                <div key={service.name} className="bg-primary/60 rounded-2xl p-3 mx-auto items-center text-primary hover:border hover:border-white">
+                <div key={service.name} className="bg-primary/60 rounded-2xl p-3 mx-auto items-center w-full text-primary hover:border hover:border-white">
                    
                    <h3 className="text-xl font-bold my-2">{service.name}</h3>
                    <p className="text-white mb-4 text-sm leading-tight">
