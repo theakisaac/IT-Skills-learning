@@ -89,13 +89,13 @@ function Explore() {
                     </ul>
                     
                     </div>
-                    
+                   
                     </div>
 
             )
         })
     }
-
+ <Button>Explore more Destinations</Button>
     
  </div>
         </section>
