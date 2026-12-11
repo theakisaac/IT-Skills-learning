@@ -76,7 +76,7 @@ function Explore() {
                         Price: <span className="text-xs text-primary">From #{trip.price.toLocaleString("en-NG")}</span>
                     </p>
 
-                    <ul className="flex mb-3 gap-1 items-center justify-start text-xs">Inclusions: 
+                    <ul className="flex  flex-wrap  mb-3 gap-1 items-center justify-start text-xs">Inclusions: 
                         {
                             trip.packages.map((tripPackage) => {
                                 return (
@@ -102,4 +102,3 @@ function Explore() {
     )
 }
 
-export default Explore;
